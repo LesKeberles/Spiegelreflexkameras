@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spiegelreflexkameras</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --dark: #1f2937;
+      --accent: #2563eb;
+      --accent-dark: #1d4ed8;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #dbe3ef;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 70px 20px 90px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 14px;
+    }
+
+    header p {
+      max-width: 750px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #dbeafe;
+    }
+
+    nav {
+      background: white;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px 40px;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      color: var(--dark);
+      font-size: 1.9rem;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      color: var(--accent-dark);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    p {
+      margin-bottom: 14px;
+    }
+
+    .hero-note {
+      margin-top: 20px;
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #f8fbff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .highlight {
+      background: #eff6ff;
+      border-left: 6px solid var(--accent);
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 18px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    th, td {
+      padding: 14px;
+      border: 1px solid var(--border);
+      text-align: left;
+    }
+
+    th {
+      background: #eaf1ff;
+      color: var(--dark);
+    }
+
+    .tips {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .tip-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 26px 20px;
+    }
+
+    @media (max-width: 700px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      section {
+        padding: 22px;
+      }
+
+      table, th, td {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Spiegelreflexkameras</h1>
+    <p>
+      Ein Überblick über Funktionsweise, Vorteile, Einsatzgebiete und Tipps für Einsteiger.
+    </p>
+    <div class="hero-note">Ideal für Fotografie, Lernen und Technikfans</div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#einleitung">Einleitung</a>
+      <a href="#funktion">Funktionsweise</a>
+      <a href="#vorteile">Vorteile</a>
+      <a href="#vergleich">Vergleich</a>
+      <a href="#tipps">Tipps</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="einleitung">
+      <h2>Was ist eine Spiegelreflexkamera?</h2>
+      <p>
+        Eine Spiegelreflexkamera ist eine Kamera mit einem optischen System aus Spiegel und Sucher.
+        Das einfallende Licht wird durch das Objektiv geleitet und mithilfe eines Spiegels in den Sucher gelenkt.
+        So kann man das Motiv direkt durch das Objektiv betrachten.
+      </p>
+      <p>
+        Spiegelreflexkameras waren lange die erste Wahl für ambitionierte Fotografen und Profis.
+        Sie bieten eine starke Bildqualität, viele manuelle Einstellmöglichkeiten und eine große Auswahl an Objektiven.
+      </p>
+      <div class="highlight">
+        Der Begriff DSLR steht für „Digital Single Lens Reflex“, also digitale Spiegelreflexkamera.
+      </div>
+    </section>
+
+    <section id="funktion">
+      <h2>Wie funktioniert sie?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Licht durchs Objektiv</h3>
+          <p>Das Licht fällt durch das angesetzte Objektiv in die Kamera.</p>
+        </div>
+        <div class="card">
+          <h3>2. Spiegel lenkt um</h3>
+          <p>Ein Spiegel leitet das Licht in den optischen Sucher weiter.</p>
+        </div>
+        <div class="card">
+          <h3>3. Auslösen</h3>
+          <p>Beim Fotografieren klappt der Spiegel hoch und der Sensor wird belichtet.</p>
+        </div>
+        <div class="card">
+          <h3>4. Bildaufnahme</h3>
+          <p>Der Sensor speichert das Bild digital auf der Speicherkarte.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vorteile">
+      <h2>Vorteile von Spiegelreflexkameras</h2>
+      <ul>
+        <li>Sehr gute Bildqualität durch größere Sensoren</li>
+        <li>Viele manuelle Einstellungen für kreative Kontrolle</li>
+        <li>Große Auswahl an Wechselobjektiven</li>
+        <li>Optischer Sucher mit direktem Blick durchs Objektiv</li>
+        <li>Geeignet für Porträts, Sport, Landschaft und Tierfotografie</li>
+      </ul>
+
+      <div class="tips">
+        <div class="tip-box">
+          <h3>Bildqualität</h3>
+          <p>Besonders bei wenig Licht liefern viele Modelle starke Ergebnisse.</p>
+        </div>
+        <div class="tip-box">
+          <h3>Flexibilität</h3>
+          <p>Mit verschiedenen Objektiven kannst du dich an viele Motive anpassen.</p>
+        </div>
+        <div class="tip-box">
+          <h3>Lernfaktor</h3>
+          <p>Ideal, um Blende, Belichtungszeit und ISO wirklich zu verstehen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vergleich">
+      <h2>Spiegelreflex vs. spiegellose Kamera</h2>
+      <p>
+        In den letzten Jahren wurden spiegellose Kameras immer beliebter. Trotzdem haben Spiegelreflexkameras
+        noch immer ihre Stärken und sind für viele Nutzer interessant.
+      </p>
+
+      <table>
+        <tr>
+          <th>Merkmal</th>
+          <th>Spiegelreflexkamera</th>
+          <th>Spiegellose Kamera</th>
+        </tr>
+        <tr>
+          <td>Sucher</td>
+          <td>Optisch</td>
+          <td>Elektronisch</td>
+        </tr>
+        <tr>
+          <td>Größe</td>
+          <td>Oft größer und schwerer</td>
+          <td>Meist kompakter</td>
+        </tr>
+        <tr>
+          <td>Akku</td>
+          <td>Oft längere Laufzeit</td>
+          <td>Häufig kürzere Laufzeit</td>
+        </tr>
+        <tr>
+          <td>Technik</td>
+          <td>Klassisches Spiegelsystem</td>
+          <td>Moderner Aufbau ohne Spiegel</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="tipps">
+      <h2>Tipps für Einsteiger</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Mit Automatik starten</h3>
+          <p>Nutze anfangs den Automatikmodus und taste dich danach an manuelle Einstellungen heran.</p>
+        </div>
+        <div class="card">
+          <h3>Objektiv bewusst wählen</h3>
+          <p>Ein 50mm-Objektiv ist oft ideal für Porträts, ein Weitwinkel eher für Landschaften.</p>
+        </div>
+        <div class="card">
+          <h3>Licht verstehen</h3>
+          <p>Gutes Licht ist oft wichtiger als teure Technik. Fotografiere möglichst bei natürlichem Licht.</p>
+        </div>
+        <div class="card">
+          <h3>Viel üben</h3>
+          <p>Mit der Zeit lernst du, wie Blende, ISO und Belichtungszeit zusammenwirken.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Website über Spiegelreflexkameras</p>
+  </footer>
+</body>
+</html>
